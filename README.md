@@ -3,7 +3,7 @@
 Background shell jobs for pi. Start a long command, keep talking to pi, get woken when it finishes. Pi sometimes gets stuck in long tool calls, and you lose all cache if it's too long. This lets Pi/models automatically put long running jobs to background, and if they don't do it, the job moves to background after 30 seconds and wakes up the llm.
 
 ```
-pi install npm:pi-bg
+pi install npm:@umarml/pi-bg
 ```
 
 If you would rather not go through npm:

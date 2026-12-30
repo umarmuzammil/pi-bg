@@ -1,5 +1,5 @@
 {
-  "name": "pi-bg",
+  "name": "@umarml/pi-bg",
   "version": "1.0.0",
   "description": "Background shell jobs for pi. Long commands move to the background and wake the agent when they finish.",
   "keywords": [
@@ -9,6 +9,9 @@
     "shell"
   ],
   "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "author": "umarmuzammil",
   "repository": {
     "type": "git",
