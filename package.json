@@ -1,0 +1,35 @@
+{
+  "name": "pi-bg",
+  "version": "1.0.0",
+  "description": "Background shell jobs for pi. Long commands move to the background and wake the agent when they finish.",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "background-jobs",
+    "shell"
+  ],
+  "license": "MIT",
+  "author": "umarmuzammil",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/umarmuzammil/pi-bg.git"
+  },
+  "homepage": "https://github.com/umarmuzammil/pi-bg#readme",
+  "bugs": {
+    "url": "https://github.com/umarmuzammil/pi-bg/issues"
+  },
+  "files": [
+    "extensions/",
+    "CHANGELOG.md"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/bg.ts"
+    ],
+    "changelogPath": "./CHANGELOG.md"
+  }
+}
